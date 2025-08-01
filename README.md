@@ -9,7 +9,7 @@ A comprehensive, production-ready Go web application boilerplate with modern arc
 - **Dependency Injection** for better testability
 - **Configuration Management** with YAML support
 - **Graceful Shutdown** handling
-- **Multiple HTTP Frameworks** support (Gin, Gorilla Mux, Standard Library)
+- **Multiple HTTP Frameworks** support (Gin Only)
 
 ### Database & Storage
 - **Multi-Database Support** (PostgreSQL, MySQL, SQLite)
@@ -78,7 +78,6 @@ go-web-app/
 │   ├── logger/          # Logging abstraction
 │   ├── metrics/         # Metrics collection
 │   └── repository/      # Abstract base repository & cached repository
-│   ├── server/          # Server initialization and routing
 │   ├── tracing/         # Distributed tracing
 │   └── validation/      # Input validation
 ├── configs/             # Configuration files
@@ -372,8 +371,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🙏 Acknowledgments
 
 - [Gin Web Framework](https://github.com/gin-gonic/gin)
-- [Gorilla Mux](https://github.com/gorilla/mux)
-- [sqlx](https://github.com/jmoiron/sqlx)
 - [Redis Go Client](https://github.com/redis/go-redis)
 - [Zap Logger](https://github.com/uber-go/zap)
 - [OpenTelemetry](https://opentelemetry.io/)
