@@ -1,0 +1,39 @@
+# External Services Configuration
+external:
+  # Weather API Configuration
+  weather:
+    url: "https://api.weatherapi.com"
+    api_key: "your-weather-api-key"
+    cache_ttl: "30m"
+
+  # Payment Gateway Configuration
+  payment:
+    provider: "stripe"  # stripe, paypal, etc.
+    api_key: "your-payment-api-key"
+    webhook_secret: "your-webhook-secret"
+    success_url: "https://your-app.com/payment/success"
+    cancel_url: "https://your-app.com/payment/cancel"
+
+  # Email Service Configuration
+  email:
+    provider: "sendgrid"  # sendgrid, mailgun, smtp
+    api_key: "your-email-api-key"
+    from_email: "noreply@your-app.com"
+    from_name: "Your App"
+
+  # SMS Service Configuration
+  sms:
+    provider: "twilio"  # twilio, nexmo
+    account_sid: "your-account-sid"
+    auth_token: "your-auth-token"
+    from_number: "+1234567890"
+
+  # File Storage Configuration
+  storage:
+    provider: "s3"  # s3, gcs, local
+    bucket: "your-bucket-name"
+    region: "us-east-1"
+    access_key: "your-access-key"
+    secret_key: "your-secret-key"
+    endpoint: ""  # For S3-compatible services
+    base_url: "https://your-cdn.com"  # For public URLs

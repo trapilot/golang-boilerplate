@@ -1,0 +1,64 @@
+# compiled output
+/bin
+/build
+/data
+/node_modules
+*.graphql
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+*.rar
+*.zip
+*.xlsx
+*.csv
+
+# OS
+.DS_Store
+
+# Tests
+/coverage
+/.nyc_output
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# dependences
+package-lock.json
+
+# environment
+.env*
+!.env.stable
+!.env.staging
+!.env.production
+config.yaml
+config.yml
+
+# build img
+*.tar
+.docker/
+.build/
+build.sql
+build.sh
+dump.sh
+tunnel.sh
+zip.sh
+
+notes
